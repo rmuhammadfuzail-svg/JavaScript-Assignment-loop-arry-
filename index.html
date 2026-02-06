@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      var multiArray = [[], [], []];
+      console.log(multiArray);
+
+      var matrix = [
+        [0, 1, 2, 3],
+        [1, 0, 1, 2],
+        [2, 1, 0, 1],
+      ];
+      console.log(matrix[0][2]);
+      console.log(matrix[1][1]);
+      console.log(matrix[2][3]);
+
+      for (var i = 1; i <= 10; i++) {
+        document.write("loop no " + i + "<br>");
+      }
+
+      document.write("<br><br>");
+
+      var tableNumber = prompt("Table ka number enter karo:");
+
+      var tableLength = prompt("Table ki length enter karo:");
+
+      tableNumber = Number(tableNumber);
+      tableLength = Number(tableLength);
+
+      for (var i = 1; i <= tableLength; i++) {
+        document.write(
+          tableNumber + " x " + i + " = " + tableNumber * i + "<br>",
+        );
+      }
+
+      document.write("<br><br>");
+
+      var fruits = ["apple", "banana", "mango", "orange", "strawberry"];
+
+      for (var i = 0; i < fruits.length; i++) {
+        document.write("index of " + i + " is " + fruits[i] + "<br>");
+      }
+
+      document.write("<br><br>");
+
+      document.write("<b>Counting:</b><br>");
+      for (var i = 1; i <= 15; i++) {
+        document.write(i + ", ");
+      }
+
+      document.write("<br><br>");
+
+      document.write("<b>Reverse counting:</b><br>");
+      for (var i = 10; i >= 1; i--) {
+        document.write(i + ", ");
+      }
+
+      document.write("<br><br>");
+
+      document.write("<b>Even:</b><br>");
+      for (var i = 0; i <= 20; i += 2) {
+        document.write(i + ", ");
+      }
+
+      document.write("<br><br>");
+
+      document.write("<b>Odd:</b><br>");
+      for (var i = 1; i < 20; i += 2) {
+        document.write(i + ", ");
+      }
+
+      document.write("<br><br>");
+
+      document.write("<b>Series:</b><br>");
+      for (var i = 2; i <= 20; i += 2) {
+        document.write(i + "k, ");
+      }
+
+      document.write("<br><br>");
+      document.write("<br><br>");
+
+      var A = [
+        "cake",
+        "apple pie",
+        "cookie",
+        "chips",
+        "patties",
+        "bread",
+        "butter",
+        "jam",
+        "donut",
+        "muffin",
+        "croissant",
+        "pizza",
+        "burger",
+        "sandwich",
+        "roll",
+        "samosa",
+        "pakora",
+        "brownie",
+        "cupcake",
+        "pastry",
+        "toast",
+        "biscuit",
+        "rusks",
+        "nimko",
+        "chocolate",
+        "ice cream",
+        "waffle",
+        "pancake",
+        "cheese",
+        "shawarma",
+        "fries",
+        "hot dog",
+        "nuggets",
+        "pasta",
+        "noodles",
+        "pizza slice",
+        "garlic bread",
+        "milk cake",
+        "cream roll",
+      ];
+
+      var userInput = prompt(
+        "Welcome to ABC Bakery. What do you want to order?",
+      );
+
+      userInput = userInput.toLowerCase();
+
+      var found = false;
+
+      for (var i = 0; i < A.length; i++) {
+        if (A[i] === userInput) {
+          found = true;
+          break;
+        }
+      }
+
+      if (found) {
+        alert(userInput + " is available at index " + i + " in our bakery.");
+      } else {
+        alert(
+          "We are sorry. " + userInput + " is not available in our bakery.",
+        );
+      }
+
+      var B = [24, 53, 78, 91, 12, 2, 200];
+
+      var largest = B[0];
+      var smallest = B[0];
+
+      for (var i = 1; i < A.length; i++) {
+        if (B[i] > largest) {
+          largest = B[i];
+        }
+
+        if (B[i] < smallest) {
+          smallest = B[i];
+        }
+      }
+
+      document.write("Largest number is: " + largest + "<br>");
+      document.write("Smallest number is: " + smallest);
+
+      document.write("<br><br>");
+
+      document.write("Multiples of 5 (1 to 100):<br>");
+
+      for (var i = 5; i <= 100; i += 5) {
+        document.write(i + ", ");
+      }
+    </script>
+  </body>
+</html>
